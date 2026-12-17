@@ -1,9 +1,13 @@
-<img src="banner.svg" width="100%" alt="Anusmita Baruah. Full-stack development and machine learning.">
+<img src="banner.svg" width="100%" alt="Anusmita Baruah. Data science, AI/ML and software engineering.">
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Full--stack%20development-ff9ec4?style=flat-square&labelColor=2a1c3d" alt="Focus: full-stack development">
-  <img src="https://img.shields.io/badge/Also-Machine%20learning-b9a2ff?style=flat-square&labelColor=2a1c3d" alt="Also: machine learning">
-  <img src="https://img.shields.io/badge/Open%20source-GSSoC%202026-ffd08a?style=flat-square&labelColor=2a1c3d" alt="Open source: GSSoC 2026">
+  <img src="https://img.shields.io/badge/Data%20Science-ff9ec4?style=flat-square" height="24" alt="Data Science">
+  <img src="https://img.shields.io/badge/Machine%20Learning-b9a2ff?style=flat-square" height="24" alt="Machine Learning">
+  <img src="https://img.shields.io/badge/Deep%20Learning-8fe3c8?style=flat-square" height="24" alt="Deep Learning">
+  <img src="https://img.shields.io/badge/Generative%20AI-ffd08a?style=flat-square" height="24" alt="Generative AI">
+  <img src="https://img.shields.io/badge/Computer%20Vision-ff9ec4?style=flat-square" height="24" alt="Computer Vision">
+  <img src="https://img.shields.io/badge/AI%20Agents-b9a2ff?style=flat-square" height="24" alt="AI Agents">
+  <img src="https://img.shields.io/badge/Full%20Stack%20Development-8fe3c8?style=flat-square" height="24" alt="Full Stack Development">
 </p>
 
 <p align="center">
