@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Anusmita Baruah. Full-stack development and machine learning.">
+<img src="banner.svg" width="100%" alt="Anusmita Baruah. Full-stack development and machine learning.">
 
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-Full--stack%20development-ff9ec4?style=flat-square&labelColor=2a1c3d" alt="Focus: full-stack development">
@@ -44,11 +44,11 @@ I'm Anusmita. I build full-stack applications and machine learning projects, fro
 ## Projects
 
 <p align="center">
-  <a href="https://github.com/Anusmita12/online-judge"><img src="assets/online-judge.svg" width="400" alt="Online Judge: runs Python, C++ and Java submissions in isolated containers, with live contests"></a>
-  <a href="https://github.com/Anusmita12/paypal"><img src="assets/tradepilot.svg" width="400" alt="TradePilot AI: a purchasing agent that negotiates quotes, with owner approval before payment"></a>
-  <a href="https://github.com/Anusmita12/QuietCost"><img src="assets/quietcost.svg" width="400" alt="QuietCost: simulates what cities pay when supportive housing is delayed"></a>
-  <a href="https://github.com/Anusmita12/infrabeacon"><img src="assets/infrabeacon.svg" width="400" alt="InfraBeacon: citizens report infrastructure problems with geotagged photos that AI classifies"></a>
-  <a href="https://github.com/Anusmita12/atomquest-goaltracker"><img src="assets/goaltracker.svg" width="400" alt="GoalTracker: set, approve and review employee goals"></a>
+  <a href="https://github.com/Anusmita12/online-judge"><img src="online-judge.svg" width="400" alt="Online Judge: runs Python, C++ and Java submissions in isolated containers, with live contests"></a>
+  <a href="https://github.com/Anusmita12/paypal"><img src="tradepilot.svg" width="400" alt="TradePilot AI: a purchasing agent that negotiates quotes, with owner approval before payment"></a>
+  <a href="https://github.com/Anusmita12/QuietCost"><img src="quietcost.svg" width="400" alt="QuietCost: simulates what cities pay when supportive housing is delayed"></a>
+  <a href="https://github.com/Anusmita12/infrabeacon"><img src="infrabeacon.svg" width="400" alt="InfraBeacon: citizens report infrastructure problems with geotagged photos that AI classifies"></a>
+  <a href="https://github.com/Anusmita12/atomquest-goaltracker"><img src="goaltracker.svg" width="400" alt="GoalTracker: set, approve and review employee goals"></a>
 </p>
 
 <details>
@@ -112,10 +112,10 @@ I'm Anusmita. I build full-stack applications and machine learning projects, fro
 ## Research ML projects
 
 <p align="center">
-  <a href="https://github.com/Anusmita12/conformal-skintone-prediction"><img src="assets/skin-tone.svg" width="400" alt="Skin Tone Conformal Prediction: tests whether skin cancer classifiers stay reliable across every skin tone"></a>
-  <a href="https://github.com/Anusmita12/retinal_fundus"><img src="assets/retinal.svg" width="400" alt="Retinal CVD Risk: predicts cardiovascular risk from eye scans with a CNN and a graph of similar patients"></a>
-  <a href="https://github.com/Anusmita12/cvd_prototype"><img src="assets/cvd.svg" width="400" alt="Heart Disease Prediction: sorts patients into risk levels with an ensemble of four models"></a>
-  <a href="https://github.com/Anusmita12/spam-email-classifier"><img src="assets/spam.svg" width="400" alt="Spam Classifier: flags spam messages with a confidence score in a small web app"></a>
+  <a href="https://github.com/Anusmita12/conformal-skintone-prediction"><img src="skin-tone.svg" width="400" alt="Skin Tone Conformal Prediction: tests whether skin cancer classifiers stay reliable across every skin tone"></a>
+  <a href="https://github.com/Anusmita12/retinal_fundus"><img src="retinal.svg" width="400" alt="Retinal CVD Risk: predicts cardiovascular risk from eye scans with a CNN and a graph of similar patients"></a>
+  <a href="https://github.com/Anusmita12/cvd_prototype"><img src="cvd.svg" width="400" alt="Heart Disease Prediction: sorts patients into risk levels with an ensemble of four models"></a>
+  <a href="https://github.com/Anusmita12/spam-email-classifier"><img src="spam.svg" width="400" alt="Spam Classifier: flags spam messages with a confidence score in a small web app"></a>
 </p>
 
 <details>
