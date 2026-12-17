@@ -13,11 +13,7 @@
 
 ## About me
 
-I'm Anusmita. I build full-stack applications and machine learning projects, from a contest platform that safely runs other people's code to models that read medical images.
-
-- **Building:** [Online Judge](https://github.com/Anusmita12/online-judge)
-- **Practising:** data structures and algorithms, working through the [Blind 75 in C++](https://github.com/Anusmita12/dsa-practice)
-- **Contributing to:** open source through GSSoC 2026
+Interested in data science, AI/ML and software engineering. I enjoy solving problems, learning new things and building useful projects.
 
 ## Tech stack
 
@@ -138,7 +134,6 @@ I'm Anusmita. I build full-stack applications and machine learning projects, fro
 | [SahiDawa](https://github.com/RatLoopz/sahidawa-india) | Side-by-side medicine comparison with searchable selection | [Merged](https://github.com/RatLoopz/sahidawa-india/pull/353), labelled *exceptional quality* |
 | [CodeLens](https://github.com/kunalverma2512/CodeLens) | Fixed mobile menu overflow and scrolling, and added Escape to close | [Merged](https://github.com/kunalverma2512/CodeLens/pull/93), labelled *exceptional quality* |
 | [Hybrid Recommender](https://github.com/leonagoel/hybrid-recommender) | Dark and light mode that remembers your choice | [Merged](https://github.com/leonagoel/hybrid-recommender/pull/202) |
-| [AI Dev Assistant](https://github.com/imDarshanGK/AI-dev-assistant) | Thumbnails for shared analysis results | [Open](https://github.com/imDarshanGK/AI-dev-assistant/pull/948) |
 
 ## GitHub stats
 
